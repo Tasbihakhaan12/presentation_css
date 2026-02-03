@@ -1,0 +1,238 @@
+/* ===== PRINT / PDF SETTINGS ===== */
+@media print {
+    body, .slide {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    .slide {
+        page-break-after: always;
+    }
+}
+
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== SLIDES ===== */
+.slide {
+    width: 100%;
+    height: 100vh;
+    padding: 80px;
+    box-sizing: border-box;
+    color: #ffffff;
+
+    /* 🔴 TEXT READABILITY FIX */
+    text-shadow: 0 3px 8px rgba(0,0,0,0.9);
+}
+
+/* ===== TEXT ===== */
+h1 { font-size: 60px; }
+h2 { font-size: 42px; }
+p, li {
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+/* ===== HIGHLIGHT ===== */
+.highlight {
+    color: #ffeb3b;
+    font-weight: bold;
+}
+
+/* ===== EXAMPLE TEXT ===== */
+.example {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ===== TEXT BOX (IMPORTANT FIX) ===== */
+.box {
+    margin-top: 25px;
+    padding: 30px;
+    border-radius: 14px;
+    font-size: 22px;
+    text-align: center;
+
+    /* 🔴 TEXT BACKGROUND FIX */
+    background: rgba(0,0,0,0.6);
+}
+
+/* ===== SLIDE BACKGROUNDS WITH OVERLAY ===== */
+
+/* Slide 1 */
+.slide1 {
+    background:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      linear-gradient(to right, #667eea, #764ba2);
+    text-align: center;
+}
+
+/* Slide 2 */
+.slide2 {
+    background:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Slide 3 */
+.slide3 {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+    background-size: cover;
+    background-position: center;
+}
+
+.color-box {
+    background-color: rgb(4, 201, 201);
+}
+
+/* Slide 4 (Cup Image) */
+.slide4 {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1511920170033-f8396924c348");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Slide 5 */
+.slide5 {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+    background-size: cover;
+    background-position: center;
+}
+
+/* ===== BACKGROUND-REPEAT EXAMPLES ===== */
+.repeat-box {
+    width: 260px;
+    height: 160px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 12px;
+
+    background-image: url("https://images.unsplash.com/photo-1511920170033-f8396924c348");
+    background-size: 80px;
+
+    border: 2px solid rgba(255, 255, 255, 0.708);
+    background-color: rgba(0,0,0,0.6);
+}
+
+.repeat {
+    background-repeat: repeat;
+}
+
+.no-repeat {
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Slide 6 */
+.slide6 {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d");
+    background-size: cover;
+    background-position: center;
+}
+
+.size-box {
+    background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+    background-size: cover;
+}
+
+/* Slide 7 */
+.slide7 {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1492724441997-5dc865305da7");
+    background-size: cover;
+    background-position: center;
+}
+
+/* ===== POSITION EXAMPLES ===== */
+.position {
+    height: 120px;
+    margin-top: 20px;
+    border-radius: 12px;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+
+    background-image: url("https://images.unsplash.com/photo-1511920170033-f8396924c348");
+    background-repeat: no-repeat;
+    background-size: 120px;
+
+    background-color: rgba(0,0,0,0.6);
+}
+
+.left { background-position: left center; }
+.center { background-position: center; }
+.right { background-position: right center; }
+
+/* Slide 8 */
+.slide8 {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Slide 9 */
+.slide9 {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Slide 10 */
+.slide10 {
+    background:
+      linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      linear-gradient(to right, #232526, #414345);
+    text-align: center;
+}
+
+.present {
+    margin-top: 40px;
+    font-size: 28px;
+}
+
+.present span {
+    color: #ffcc00;
+    font-weight: bold;
+}
+/* Slide 1 (Intro) */
+.slide1 {
+    background:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e"); /* Ocean / colorful */
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+/* Slide 10 (Thank You) */
+.slide10 {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1511920170033-f8396924c348"); /* Cup image */
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
